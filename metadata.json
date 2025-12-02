@@ -1,0 +1,8 @@
+{
+  "name": "CityHarvest HCMC",
+  "description": "An AI-powered urban farming platform connecting producers and consumers in Ho Chi Minh City.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
